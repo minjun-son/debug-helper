@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Result</title>
+</head>
+<body>
+
+<h2>Analysis Result</h2>
+
+<p><b>Language:</b> {{ row[1] }}</p>
+
+<p><b>Error Message:</b></p>
+<pre>{{ row[2] }}</pre>
+
+<p><b>Error Type:</b> {{ row[5] }}</p>
+<p><b>Category:</b> {{ row[6] }}</p>
+
+<hr>
+
+{% if template %}
+  <h3>{{ template.title }}</h3>
+  <p><b>Summary:</b> {{ template.summary }}</p>
+
+  <p><b>How to fix:</b></p>
+  <ol>
+    {% for step in template.fix %}
+      <li>{{ step }}</li>
+    {% endfor %}
+  </ol>
+
+  <p><b>Example:</b></p>
+  <pre>{{ template.example }}</pre>
+{% else %}
+  <p><i>No template yet for this error type.</i></p>
+{% endif %}
+
+<p>
+  <a href="/">Back</a> |
+  <a href="/history">History</a>
+</p>
+
+</body>
+</html>

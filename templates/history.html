@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>History</title>
+</head>
+<body>
+
+<h2>History</h2>
+
+<ul>
+{% for r in rows %}
+  <li>
+    <a href="/result/{{ r[0] }}">
+      {{ r[1] }} | {{ r[2] }} | {{ r[3] }}
+    </a>
+  </li>
+{% endfor %}
+</ul>
+
+<p><a href="/">Back</a></p>
+
+</body>
+</html>

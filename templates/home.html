@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Debug Helper</title>
+</head>
+<body>
+
+<h1>Debug Helper</h1>
+
+<form action="/submit" method="post">
+
+  <p>
+    <b>Language:</b>
+    <label><input type="radio" name="language" value="python" checked> Python</label>
+    <label><input type="radio" name="language" value="java"> Java</label>
+  </p>
+
+  <p>
+    <textarea name="error" rows="6" cols="70"
+      placeholder="Paste error message" required></textarea>
+  </p>
+
+  <p>
+    <textarea name="code" rows="8" cols="70"
+      placeholder="Paste your code (optional)"></textarea>
+  </p>
+
+  <p>
+    <input type="text" name="intent" size="70"
+      placeholder="What were you trying to do? (optional)">
+  </p>
+
+  <button type="submit">Analyze</button>
+
+</form>
+
+<p><a href="/history">View history</a></p>
+
+</body>
+</html>
